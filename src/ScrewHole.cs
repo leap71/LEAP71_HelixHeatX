@@ -1,5 +1,5 @@
 ﻿//
-// SPDX-License-Ivoxtifier: Apache-2.0
+// SPDX-License-Identifier: Apache-2.0
 //
 // The LEAP 71 ShapeKernel is an open source geometry engine
 // specifically for use in Computational Engineering Models (CEM).
